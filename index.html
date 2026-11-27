@@ -29,15 +29,14 @@
       background: transparent;
     }
 
-    /* 550px gives all 3 Indices rows full clearance while cropping the bottom pill */
+    /* 465px keeps the overall card compact while showing all 3 primary Indices */
     .widget-wrapper {
       position: relative;
       width: 100%;
-      height: 550px;
+      height: 465px;
       overflow: hidden;
     }
 
-    /* Compact top-right pill sized to match the Indices/Stocks/Bonds tab buttons */
     .tv-pill {
       position: absolute;
       top: 13px;
@@ -70,12 +69,12 @@
       display: block;
     }
 
-    /* 585px internal height pushes TradingView's native bottom pill below the 550px cutoff */
+    /* 500px internal height + 4 indices pushes DJI completely above the 465px cutoff */
     .tradingview-widget-container,
     .tradingview-widget-container__widget,
     .tradingview-widget-container iframe {
       width: 100% !important;
-      height: 585px !important;
+      height: 500px !important;
       display: block;
     }
 
@@ -116,14 +115,15 @@
     showSymbolLogo: true,
     showFloatingTooltip: false,
     width: "100%",
-    height: 585,
+    height: 500,
     tabs: [
       {
         title: "Indices",
         symbols: [
           { s: "FOREXCOM:SPXUSD", d: "US SP 500 CFD" },
           { s: "CAPITALCOM:NAS100", d: "US Tech 100" },
-          { s: "FOREXCOM:DJI", d: "Wall Street CFD" }
+          { s: "FOREXCOM:DJI", d: "Wall Street CFD" },
+          { s: "FOREXCOM:US2000", d: "US Small Cap 2000" }
         ]
       },
       {
