@@ -10,7 +10,6 @@
       --pill-bg: #ffffff;
       --pill-fg: #131722;
       --pill-border: rgba(0, 0, 0, 0.08);
-      --mask-bg: #ffffff;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -18,7 +17,6 @@
         --pill-bg: #1e222d;
         --pill-fg: #ffffff;
         --pill-border: rgba(255, 255, 255, 0.1);
-        --mask-bg: #1f1f1f;
       }
     }
 
@@ -35,10 +33,11 @@
       -webkit-tap-highlight-color: transparent;
     }
 
+    /* 626px wrapper + 660px internal widget hides the native bottom pill cleanly with zero masks */
     .widget-wrapper {
       position: relative;
       width: 100%;
-      height: 660px;
+      height: 626px;
       overflow: hidden;
     }
 
@@ -85,19 +84,6 @@
       }
     }
 
-    /* Covers the native bottom-right badge without cropping the 4th row */
-    .bottom-badge-mask {
-      position: absolute;
-      bottom: 6px;
-      right: 6px;
-      width: 118px;
-      height: 30px;
-      background: var(--mask-bg);
-      z-index: 10;
-      pointer-events: none;
-    }
-
-    /* Exact same 660px height as wrapper = zero vertical cropping */
     .tradingview-widget-container,
     .tradingview-widget-container__widget,
     .tradingview-widget-container iframe {
@@ -125,8 +111,6 @@
   <div class="tradingview-widget-container" id="market-overview-container">
     <div class="tradingview-widget-container__widget"></div>
   </div>
-
-  <div class="bottom-badge-mask"></div>
 </div>
 
 <script>
