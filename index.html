@@ -20,7 +20,9 @@
       }
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     html, body {
       margin: 0;
@@ -31,11 +33,10 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    /* 475px fits the compact chart + 4 full rows cleanly on both desktop and mobile */
     .widget-wrapper {
       position: relative;
       width: 100%;
-      height: 475px;
+      height: 595px;
       overflow: hidden;
     }
 
@@ -91,12 +92,11 @@
       }
     }
 
-    /* 511px internal height crops out TradingView's bottom pill */
     .tradingview-widget-container,
     .tradingview-widget-container__widget,
     .tradingview-widget-container iframe {
       width: 100% !important;
-      height: 511px !important;
+      height: 631px !important;
       display: block;
     }
 
@@ -137,18 +137,14 @@
     showSymbolLogo: true,
     showFloatingTooltip: false,
     width: "100%",
-    height: 511,
+    height: 631,
     tabs: [
       {
         title: "Indices",
         symbols: [
           { s: "FOREXCOM:SPXUSD", d: "US SP 500 CFD" },
           { s: "CAPITALCOM:NAS100", d: "US Tech 100" },
-          { s: "FOREXCOM:DJI", d: "Wall Street CFD" },
-          { s: "FOREXCOM:US2000", d: "US Small Cap 2000" },
-          { s: "TVC:DXY", d: "US Dollar Index" },
-          { s: "TVC:GOLD", d: "Gold Spot" },
-          { s: "TVC:USOIL", d: "WTI Crude Oil" }
+          { s: "FOREXCOM:DJI", d: "Wall Street CFD" }
         ]
       },
       {
@@ -170,10 +166,7 @@
           { s: "FRED:DGS2", d: "US 2Y Yield" },
           { s: "FRED:DGS5", d: "US 5Y Yield" },
           { s: "FRED:DGS10", d: "US 10Y Yield" },
-          { s: "FRED:DGS30", d: "US 30Y Yield" },
-          { s: "FRED:DGS1", d: "US 1Y Yield" },
-          { s: "FRED:DGS6MO", d: "US 6M Yield" },
-          { s: "FRED:DGS3MO", d: "US 3M Yield" }
+          { s: "FRED:DGS30", d: "US 30Y Yield" }
         ]
       }
     ]
