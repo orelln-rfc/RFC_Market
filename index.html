@@ -16,6 +16,7 @@
         --fg: #d1d4dc;
       }
     }
+
     * { box-sizing: border-box; }
     html, body { height: 100%; margin: 0; }
     body {
@@ -26,19 +27,22 @@
       justify-content: center;
       padding: 24px 16px;
     }
-     }
 
-    /* Hides the attribution text completely */
-    .tradingview-widget-copyright {
-      display: none !important;
-    }
     main {
       width: 100%;
       max-width: 960px;
     }
+
+    /* Clips the bottom ~30px attribution bar inside the Web Component */
+    .widget-crop {
+      width: 100%;
+      overflow: hidden;
+    }
+
     tv-market-overview {
       display: block;
       width: 100%;
+      margin-bottom: -30px; /* Pulls the bottom footer out of the visible box */
     }
   </style>
 </head>
@@ -46,7 +50,9 @@
   <main>
     <script type="module" src="https://widgets.tradingview-widget.com/w/en/tv-market-overview.js"></script>
 
-    <tv-market-overview symbol-sectors='[{"sectionName":"Indices","symbols":["FOREXCOM:SPXUSD","CAPITALCOM:NAS100","FOREXCOM:DJI"]},{"sectionName":"Stocks","symbols":["NASDAQ:AAPL","NASDAQ:NVDA","NASDAQ:TSLA","NASDAQ:AMD","NASDAQ:ANT","NASDAQ:MSFT","NASDAQ:AVGO","NYSE:V"]},{"sectionName":"Bonds","symbols":["FRED:DGS2","FRED:DGS5","FRED:DGS10","FRED:DGS30"]}]'></tv-market-overview>
+    <div class="widget-crop">
+      <tv-market-overview symbol-sectors='[{"sectionName":"Indices","symbols":["FOREXCOM:SPXUSD","CAPITALCOM:NAS100","FOREXCOM:DJI"]},{"sectionName":"Stocks","symbols":["NASDAQ:AAPL","NASDAQ:NVDA","NASDAQ:TSLA","NASDAQ:AMD","NASDAQ:ANT","NASDAQ:MSFT","NASDAQ:AVGO","NYSE:V"]},{"sectionName":"Bonds","symbols":["FRED:DGS2","FRED:DGS5","FRED:DGS10","FRED:DGS30"]}]'></tv-market-overview>
+    </div>
   </main>
 </body>
 </html>
