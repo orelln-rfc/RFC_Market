@@ -29,11 +29,11 @@
       background: transparent;
     }
 
-    /* 465px keeps the overall card compact while showing all 3 primary Indices */
+    /* 490px gives 4 full rows on Bonds plenty of clearance while keeping 3 Indices clean */
     .widget-wrapper {
       position: relative;
       width: 100%;
-      height: 465px;
+      height: 490px;
       overflow: hidden;
     }
 
@@ -69,12 +69,12 @@
       display: block;
     }
 
-    /* 500px internal height + 4 indices pushes DJI completely above the 465px cutoff */
+    /* 525px keeps TradingView's bottom-right pill cropped below the 490px wrapper */
     .tradingview-widget-container,
     .tradingview-widget-container__widget,
     .tradingview-widget-container iframe {
       width: 100% !important;
-      height: 500px !important;
+      height: 525px !important;
       display: block;
     }
 
@@ -115,15 +115,14 @@
     showSymbolLogo: true,
     showFloatingTooltip: false,
     width: "100%",
-    height: 500,
+    height: 525,
     tabs: [
       {
         title: "Indices",
         symbols: [
           { s: "FOREXCOM:SPXUSD", d: "US SP 500 CFD" },
           { s: "CAPITALCOM:NAS100", d: "US Tech 100" },
-          { s: "FOREXCOM:DJI", d: "Wall Street CFD" },
-          { s: "FOREXCOM:US2000", d: "US Small Cap 2000" }
+          { s: "FOREXCOM:DJI", d: "Wall Street CFD" }
         ]
       },
       {
@@ -142,10 +141,10 @@
       {
         title: "Bonds",
         symbols: [
-          { s: "FRED:DGS2", d: "US 2Y Yield" },
-          { s: "FRED:DGS5", d: "US 5Y Yield" },
-          { s: "FRED:DGS10", d: "US 10Y Yield" },
-          { s: "FRED:DGS30", d: "US 30Y Yield" }
+          { s: "TVC:US02Y", d: "US 2Y Yield" },
+          { s: "TVC:US05Y", d: "US 5Y Yield" },
+          { s: "TVC:US10Y", d: "US 10Y Yield" },
+          { s: "TVC:US30Y", d: "US 30Y Yield" }
         ]
       }
     ]
