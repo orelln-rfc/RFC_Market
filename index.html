@@ -5,21 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Market Overview</title>
   <style>
-    :root {
-      color-scheme: light dark;
-      --pill-bg: #ffffff;
-      --pill-fg: #131722;
-      --pill-border: rgba(0, 0, 0, 0.08);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --pill-bg: #1e222d;
-        --pill-fg: #ffffff;
-        --pill-border: rgba(255, 255, 255, 0.1);
-      }
-    }
-
     html, body {
       margin: 0;
       padding: 0;
@@ -27,53 +12,18 @@
       height: 100%;
       overflow: hidden;
       background: transparent;
-      position: relative;
-    }
-
-    .tv-pill {
-      position: absolute;
-      top: 13px;
-      right: 12px;
-      z-index: 10;
-      height: 24px;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 0 9px;
-      border-radius: 999px;
-      background: var(--pill-bg);
-      color: var(--pill-fg);
-      border: 1px solid var(--pill-border);
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
-      font: 600 11px/1 -apple-system, BlinkMacSystemFont, "Trebuchet MS", Roboto, Ubuntu, sans-serif;
-      text-decoration: none;
-    }
-
-    .tv-pill svg {
-      width: 13px;
-      height: 10px;
-      fill: currentColor;
-      display: block;
     }
 
     .tradingview-widget-container,
     .tradingview-widget-container__widget,
     .tradingview-widget-container iframe {
       width: 100% !important;
-      height: calc(100% + 34px) !important;
+      height: 100% !important;
       display: block;
     }
   </style>
 </head>
 <body>
-
-<a class="tv-pill" href="https://www.tradingview.com/" target="_blank" rel="noopener nofollow" aria-label="TradingView">
-  <svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg">
-    <path d="M14 22H7V11H0V4h14v18zM28 22h-8l7.5-18h8L28 22z"/>
-    <circle cx="20" cy="8" r="4"/>
-  </svg>
-  <span>TradingView</span>
-</a>
 
 <div class="tradingview-widget-container" id="market-overview-container">
   <div class="tradingview-widget-container__widget"></div>
