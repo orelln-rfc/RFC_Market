@@ -14,10 +14,11 @@
       background: transparent;
     }
 
+    /* Leaves a 38px gutter on the right so the native TV circle never overlaps row 3's numbers */
     .tradingview-widget-container,
     .tradingview-widget-container__widget,
     .tradingview-widget-container iframe {
-      width: 100% !important;
+      width: calc(100% - 38px) !important;
       height: 100% !important;
       display: block;
     }
