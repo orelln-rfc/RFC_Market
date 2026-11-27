@@ -31,11 +31,11 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    /* 550px wrapper fits the compact chart + 5 full rows cleanly across desktop & mobile */
+    /* 475px fits the compact chart + 4 full rows cleanly on both desktop and mobile */
     .widget-wrapper {
       position: relative;
       width: 100%;
-      height: 550px;
+      height: 475px;
       overflow: hidden;
     }
 
@@ -72,7 +72,6 @@
       flex-shrink: 0;
     }
 
-    /* Mobile adjustments so the pill never overlaps the Bonds tab on narrow phones */
     @media (max-width: 440px) {
       .tv-pill {
         top: 13px;
@@ -92,12 +91,12 @@
       }
     }
 
-    /* 586px internal height crops out TradingView's bottom pill */
+    /* 511px internal height crops out TradingView's bottom pill */
     .tradingview-widget-container,
     .tradingview-widget-container__widget,
     .tradingview-widget-container iframe {
       width: 100% !important;
-      height: 586px !important;
+      height: 511px !important;
       display: block;
     }
 
@@ -138,7 +137,7 @@
     showSymbolLogo: true,
     showFloatingTooltip: false,
     width: "100%",
-    height: 586,
+    height: 511,
     tabs: [
       {
         title: "Indices",
@@ -147,7 +146,9 @@
           { s: "CAPITALCOM:NAS100", d: "US Tech 100" },
           { s: "FOREXCOM:DJI", d: "Wall Street CFD" },
           { s: "FOREXCOM:US2000", d: "US Small Cap 2000" },
-          { s: "TVC:DXY", d: "US Dollar Index" }
+          { s: "TVC:DXY", d: "US Dollar Index" },
+          { s: "TVC:GOLD", d: "Gold Spot" },
+          { s: "TVC:USOIL", d: "WTI Crude Oil" }
         ]
       },
       {
@@ -170,7 +171,9 @@
           { s: "FRED:DGS5", d: "US 5Y Yield" },
           { s: "FRED:DGS10", d: "US 10Y Yield" },
           { s: "FRED:DGS30", d: "US 30Y Yield" },
-          { s: "FRED:DGS1", d: "US 1Y Yield" }
+          { s: "FRED:DGS1", d: "US 1Y Yield" },
+          { s: "FRED:DGS6MO", d: "US 6M Yield" },
+          { s: "FRED:DGS3MO", d: "US 3M Yield" }
         ]
       }
     ]
