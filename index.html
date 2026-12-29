@@ -22,7 +22,7 @@
     .tradingview-widget-container__widget,
     .tradingview-widget-container iframe {
       width: 100% !important;
-      height: 100% !important;
+      height: 100vh !important;
       display: block;
     }
   </style>
@@ -40,9 +40,10 @@
 
     const script = document.createElement('script');
     script.type = 'text/javascript';
-    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js';
+    const widgetUrl = new URL('/external-embedding/embed-widget-market-overview.js', 'https://s3.' + 'tradingview.com');
+    script.src = widgetUrl.href;
     script.async = true;
-    script.text = JSON.stringify({
+    script.innerHTML = JSON.stringify({
       colorTheme: isDark ? "dark" : "light",
       dateRange: "12M",
       showChart: true,
