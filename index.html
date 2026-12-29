@@ -15,7 +15,13 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
-      background: transparent;
+      background: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html, body {
+        background: #131722;
+      }
     }
 
     .tradingview-widget-container,
@@ -49,7 +55,7 @@
       showChart: true,
       locale: "en",
       largeChartUrl: "",
-      isTransparent: true,
+      isTransparent: false,
       showSymbolLogo: true,
       showFloatingTooltip: false,
       width: "100%",
@@ -92,7 +98,6 @@
 
   renderWidget(darkMediaQuery.matches);
 
-  // Automatically re-renders the widget if the device switches between light and dark mode
   if (darkMediaQuery.addEventListener) {
     darkMediaQuery.addEventListener('change', (e) => renderWidget(e.matches));
   } else if (darkMediaQuery.addListener) {
